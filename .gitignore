@@ -1,0 +1,4 @@
+node_modules/
+scene1-video/out/
+.DS_Store
+Thumbs.db

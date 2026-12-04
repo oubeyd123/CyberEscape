@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cyber Escape : visionneuse de scènes</title>
+<style>
+  body { margin: 0; background: #17120c; color: #ecdcc0; font-family: Georgia, serif; }
+  header { padding: 32px 40px 8px; }
+  h1 { margin: 0; font-size: 30px; letter-spacing: 1px; }
+  .sub { color: #a8916d; font-family: Consolas, monospace; font-size: 13px; letter-spacing: 2px; margin-top: 6px; }
+  main { padding: 16px 40px 48px; display: grid; gap: 28px; }
+  h2 { font-size: 18px; margin: 0 0 12px; color: #d9b98c; font-family: Consolas, monospace; letter-spacing: 2px; text-transform: uppercase; }
+  .row { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 18px; }
+  .card { background: #221a11; border: 1px solid #4a3a26; border-radius: 6px; overflow: hidden; }
+  .card .body { padding: 12px 14px; }
+  .card b { display: block; font-size: 16px; }
+  .card span { color: #a8916d; font-size: 13px; }
+  .card a { color: #46e1ff; font-family: Consolas, monospace; font-size: 13px; text-decoration: none; margin-right: 14px; }
+  video, img { width: 100%; display: block; background: #000; aspect-ratio: 16/9; object-fit: cover; }
+  .tag { display: inline-block; background: #d9925a; color: #1a0f08; font: bold 11px Consolas, monospace; padding: 2px 7px; margin-left: 6px; vertical-align: middle; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Cyber Escape · Musée de la Civilisation</h1>
+  <div class="sub">VISIONNEUSE · SCÈNES EN DIRECT, VIDÉOS, ILLUSTRATIONS, SCÉNARIOS</div>
+</header>
+<main>
+  <section>
+    <h2>Jouer</h2>
+    <div class="row">
+      <div class="card"><div class="body"><b>▶ Cyber Escape <span class="tag">PLEIN ÉCRAN</span></b><span>Le jeu complet, du prologue à la fin, en plein écran sur toutes les scènes · F active/désactive le plein écran</span><br><br><a href="game.html">▶ Jouer</a> · <a href="game.html?scene=story3">commencer à la scène 03</a></div></div>
+    </div>
+  </section>
+  <section>
+    <h2>Scènes en direct (dans le navigateur)</h2>
+    <div class="row">
+      <div class="card"><div class="body"><b>Prologue : La ville déchue · Le vagabond <span class="tag">COMMENCER ICI</span></b><span>Introduction narrée · Entrée / Espace / clic pour avancer · enchaîne sur la scène 01</span><br><br><a href="prologue.html">▶ Jouer</a></div></div>
+      <div class="card"><div class="body"><b>Scène 01 : La Salle des Années <span class="tag">ACTUELLE</span></b><span>Style encre/BD, boucle de 62 s</span><br><br><a href="hall.html">▶ Jouer</a></div></div>
+      <div class="card"><div class="body"><b>Scène 01 : illustrations animées</b><span>Illustrations animées · Entrée / Espace / clic pour avancer</span><br><br><a href="story.html">▶ Jouer</a></div></div>
+      <div class="card"><div class="body"><b>Scène 01 : low-poly</b><span>Première version, boucle de 62 s</span><br><br><a href="index.html">▶ Jouer</a></div></div>
+      <div class="card"><div class="body"><b>Scène 02 : La dernière sauvegarde</b><span>La porte s’ouvre · la Chouette · Défi 02 (crypto) · enchaîne sur la scène 03</span><br><br><a href="story2.html">▶ Jouer</a></div></div>
+      <div class="card"><div class="body"><b>Scène 03 : Le chemin du retour <span class="tag">NOUVEAU</span></b><span>Le registre · Défi 03 (réseau) · la fin</span><br><br><a href="story3.html">▶ Jouer</a> · <a href="story3.html?from=challenge">aller directement au défi</a></div></div>
+    </div>
+  </section>
+  <section>
+    <h2>Vidéos (avec son)</h2>
+    <div class="row">
+      <div class="card"><video src="out/scene1.mp4" controls preload="metadata"></video><div class="body"><b>scene1.mp4 <span class="tag">ACTUELLE</span></b><span>Style encre</span></div></div>
+      <div class="card"><video src="out/scene1-illustrated.mp4" controls preload="metadata"></video><div class="body"><b>scene1-illustrated.mp4</b><span>Illustrations animées</span></div></div>
+      <div class="card"><video src="out/scene1-lowpoly.mp4" controls preload="metadata"></video><div class="body"><b>scene1-lowpoly.mp4</b><span>Low-poly</span></div></div>
+    </div>
+  </section>
+  <section>
+    <h2>Illustrations (scenes/imq)</h2>
+    <div class="row">
+      <div class="card"><a href="/imq/scene1.jpg"><img src="/imq/scene1.jpg" alt="Extérieur du musée"></a><div class="body"><span>scene1.jpg · extérieur</span></div></div>
+      <div class="card"><a href="/imq/scene2.jpg"><img src="/imq/scene2.jpg" alt="Grande galerie"></a><div class="body"><span>scene2.jpg · galerie</span></div></div>
+      <div class="card"><a href="/imq/scene_3.jpg"><img src="/imq/scene_3.jpg" alt="Trois portes"></a><div class="body"><span>scene_3.jpg · trois portes</span></div></div>
+      <div class="card"><a href="/imq/2030.jpg"><img src="/imq/2030.jpg" alt="Salle 2030"></a><div class="body"><span>2030.jpg</span></div></div>
+      <div class="card"><a href="/imq/2037.jpg"><img src="/imq/2037.jpg" alt="Salle 2037"></a><div class="body"><span>2037.jpg</span></div></div>
+    </div>
+  </section>
+  <section>
+    <h2>Scénarios des scènes</h2>
+    <div class="row">
+      <div class="card"><div class="body"><b>00 · Prologue</b><a href="/scenes/00-prologue.md">Ouvrir le scénario</a></div></div>
+      <div class="card"><div class="body"><b>01 · La Salle des Années</b><a href="/scenes/01-hall-of-years.md">Ouvrir le scénario</a></div></div>
+      <div class="card"><div class="body"><b>02 · La dernière sauvegarde</b><a href="/scenes/02-the-last-backup.md">Ouvrir le scénario</a></div></div>
+      <div class="card"><div class="body"><b>03 · Le chemin du retour</b><a href="/scenes/03-the-way-back.md">Ouvrir le scénario</a></div></div>
+    </div>
+  </section>
+</main>
+</body>
+</html>
