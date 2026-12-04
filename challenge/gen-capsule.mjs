@@ -7,7 +7,7 @@ import path from 'node:path';
 import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
-const CAPSULE_URL = 'https://example.com/';
+const CAPSULE_URL = 'https://call-safra.rayenbouzaien53.workers.dev/';
 const DECOY_URL = 'https://curator.lan/progress';
 
 const u = new URL(CAPSULE_URL);

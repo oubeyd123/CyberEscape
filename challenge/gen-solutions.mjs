@@ -36,11 +36,11 @@ const SOLUTIONS = {
       { cmd: 'nmap -sn 10.20.41.0/24', why: "`ip a` montre que tu es 10.20.41.37/24. Le scan ping trouve 4 machines, et pas de nid : il ignore les pings." },
       { cmd: 'arp -a', why: 'Le cache ARP liste tous les voisins qui t\'ont parlé, ping ou pas : `? (10.20.41.53)`, MAC `4d:49:4e:45:52:56` (MINERV en ASCII).' },
       { cmd: 'nmap -Pn 10.20.41.53', why: 'Scanne sans pinger d\'abord : les ports 53 (DNS) et 4100 (un relais) sont ouverts.' },
-      { cmd: 'dig @10.20.41.53 capsule.minerva.lan TXT', why: "Interroge le DNS du nid lui-même : fragments `seq=1/3 https://` et `seq=3/3 .com/`, et le fragment 2 est détenu par le relais sur tcp/4100." },
-      { cmd: 'nc 10.20.41.53 4100', why: "Le relais demande vers quelle année on retourne : `2026` (d'après capsule.cfg). Il répond `seq=2/3 example`." },
-      { cmd: 'chrono https://example.com/', why: 'Les fragments dans l\'ordre seq : `https://` + `example` + `.com/`. Ouvre la capsule.' },
+      { cmd: 'dig @10.20.41.53 capsule.minerva.lan TXT', why: "Interroge le DNS du nid lui-même : fragments `seq=1/3 https://` et `seq=3/3 .dev/`, et le fragment 2 est détenu par le relais sur tcp/4100." },
+      { cmd: 'nc 10.20.41.53 4100', why: "Le relais demande vers quelle année on retourne : `2026` (d'après capsule.cfg). Il répond `seq=2/3 call-safra.rayenbouzaien53.workers`." },
+      { cmd: 'chrono https://call-safra.rayenbouzaien53.workers.dev/', why: 'Les fragments dans l\'ordre seq : `https://` + `call-safra.rayenbouzaien53.workers` + `.dev/`. Ouvre la capsule.' },
     ],
-    answer: { label: 'Lien de la capsule :', value: 'https://example.com/' },
+    answer: { label: 'Lien de la capsule :', value: 'https://call-safra.rayenbouzaien53.workers.dev/' },
   },
 };
 
