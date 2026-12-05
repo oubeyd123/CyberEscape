@@ -1,0 +1,890 @@
+[
+ {
+  "id": "8836b681",
+  "who": "NOUR*",
+  "text": "Le Musée de la Civilisation. Cinquante ans de pillards... et il tient toujours debout.",
+  "file": "story.js"
+ },
+ {
+  "id": "be5ed7da",
+  "who": "NOUR*",
+  "text": "Les pilleurs prennent ce qui brille. Ils ne prennent pas ce qu'ils ne comprennent pas.",
+  "file": "story.js"
+ },
+ {
+  "id": "c962e1bf",
+  "who": "CURATOR",
+  "text": "Bienvenue, visiteur. Veuillez traverser la Salle des Années. Chaque salle représente une année de progrès humain.",
+  "file": "story.js"
+ },
+ {
+  "id": "c1c2843c",
+  "who": "NOUR",
+  "text": "...Toujours en marche après tout ce temps ? Soit c'est très bon signe, soit très mauvais.",
+  "file": "story.js"
+ },
+ {
+  "id": "b585d355",
+  "who": "NOUR*",
+  "text": "Les tableaux sont toujours aux murs. Personne ne mange de tableaux.",
+  "file": "story.js"
+ },
+ {
+  "id": "a94b700a",
+  "who": "NOUR*",
+  "text": "Trois portes. 2037... 2030... et 2041.",
+  "file": "story.js"
+ },
+ {
+  "id": "d84176f7",
+  "who": "NOUR*",
+  "text": "Deux sont grandes ouvertes. La troisième a un digicode. Gardons-la pour la fin.",
+  "file": "story.js"
+ },
+ {
+  "id": "a1a58642",
+  "who": "NOUR",
+  "text": "2030. Une machine qui tirait l'eau de l'air... et elle goutte encore.",
+  "file": "story.js"
+ },
+ {
+  "id": "7a16ab27",
+  "who": "PLAQUE",
+  "text": "« Nous pensions que la technologie sauverait la planète. Elle nous a seulement fait gagner du temps. »",
+  "file": "story.js"
+ },
+ {
+  "id": "e8fe3525",
+  "who": "NOUR*",
+  "text": "Même les pillards ont laissé le drone derrière sa vitre. Étrange.",
+  "file": "story.js"
+ },
+ {
+  "id": "d29f4c7e",
+  "who": "CURATOR",
+  "text": "Exposition 2037 : l'Effondrement. Merci de ne pas toucher le terminal.",
+  "file": "story.js"
+ },
+ {
+  "id": "341c29bc",
+  "who": "NOUR",
+  "text": "Une ville avant... et après. Et une carte couverte de rouge.",
+  "file": "story.js"
+ },
+ {
+  "id": "21a4baa9",
+  "who": "CURATOR",
+  "text": "Le saviez-vous ? En 2037, 81 % des intrusions commençaient encore par un mot de passe faible.",
+  "file": "story.js"
+ },
+ {
+  "id": "9d11029f",
+  "who": "NOUR",
+  "text": "Évidemment.",
+  "file": "story.js"
+ },
+ {
+  "id": "2c440691",
+  "who": "CURATOR",
+  "text": "Veuillez ne pas accéder à l'exposition restreinte.",
+  "file": "story.js"
+ },
+ {
+  "id": "4ce7f15d",
+  "who": "NOUR",
+  "text": "Restreinte. Voilà un mot qui me plaît.",
+  "file": "story.js"
+ },
+ {
+  "id": "a2d25f5b",
+  "who": "NOUR*",
+  "text": "De la rouille. Des rayures. Des traces de pied-de-biche. Cinquante ans de pillards... et aucun n'est passé.",
+  "file": "story.js"
+ },
+ {
+  "id": "56fdd9fc",
+  "who": "CURATOR",
+  "text": "L'exposition restreinte ne peut pas être forcée. Elle ne peut qu'être comprise.",
+  "file": "story.js"
+ },
+ {
+  "id": "83b70739",
+  "who": "NOUR",
+  "text": "Ils ont tous essayé de la casser. Personne n'a essayé de penser comme ceux qui l'ont construite.",
+  "file": "story.js"
+ },
+ {
+  "id": "a9dda0ec",
+  "who": "CURATOR",
+  "text": "Accès… autorisé. Nombre de visiteurs : un. Visiteurs à l’intérieur : zéro… pour l’instant.",
+  "file": "story2.js"
+ },
+ {
+  "id": "0c5a507a",
+  "who": "NOUR",
+  "text": "Quarante-huit mille essais. Pas un n’a demandé à la porte comment elle voulait être ouverte.",
+  "file": "story2.js"
+ },
+ {
+  "id": "3356cc8c",
+  "who": "NOUR*",
+  "text": "Cinquante ans scellée. Quoi qu’il y ait là-dedans, personne n’y a touché.",
+  "file": "story2.js"
+ },
+ {
+  "id": "9a9b120e",
+  "who": "NOUR*",
+  "text": "…C’est tout ?",
+  "file": "story2.js"
+ },
+ {
+  "id": "6659ac92",
+  "who": "NOUR*",
+  "text": "Pas de tableaux. Pas de vitrines. Juste des fissures, des toiles d’araignée… et un trou dans le plafond.",
+  "file": "story2.js"
+ },
+ {
+  "id": "ddd393a4",
+  "who": "CURATOR",
+  "text": "Exposition 2041. La dernière année du progrès humain. Merci de ne pas toucher la pièce exposée.",
+  "file": "story2.js"
+ },
+ {
+  "id": "e3f46804",
+  "who": "NOUR",
+  "text": "La dernière année. Et tout ce qu’elle a laissé, c’est une table.",
+  "file": "story2.js"
+ },
+ {
+  "id": "a7df1844",
+  "who": "NOUR*",
+  "text": "Non. Pas seulement une table.",
+  "file": "story2.js"
+ },
+ {
+  "id": "20b2585d",
+  "who": "TAG",
+  "text": "« Pour la génération future. »",
+  "file": "story2.js"
+ },
+ {
+  "id": "09a79181",
+  "who": "NOUR",
+  "text": "Une clé USB. Une porte blindée, un mot de passe, cinquante ans… pour un truc qui tient dans ma poche.",
+  "file": "story2.js"
+ },
+ {
+  "id": "eea8598d",
+  "who": "CURATOR",
+  "text": "Cette pièce n’est pas destinée aux visi— █▓▒ —réservée à la préservation.",
+  "file": "story2.js"
+ },
+ {
+  "id": "c0d05b7f",
+  "who": "NOUR",
+  "text": "Tu as verrouillé toutes les portes de ce musée pour ça. Je veux savoir pourquoi.",
+  "file": "story2.js"
+ },
+ {
+  "id": "2089f0a6",
+  "who": "NOUR*",
+  "text": "Vieux connecteur. Heureusement, mon deck est encore plus vieux.",
+  "file": "story2.js"
+ },
+ {
+  "id": "1bb9555f",
+  "who": "CURATOR",
+  "text": "Visiteur. Retirez le périphérique.",
+  "file": "story2.js"
+ },
+ {
+  "id": "b44e609e",
+  "who": "NOUR",
+  "text": "Hors de question. Voyons ce que le monde a laissé derrière lui.",
+  "file": "story2.js"
+ },
+ {
+  "id": "32f86280",
+  "who": "CURATOR",
+  "text": "…Il n’aurait pas dû vous laisser entrer. Je n’aurais pas dû vous laisser entrer.",
+  "file": "story2.js"
+ },
+ {
+  "id": "186ebf03",
+  "who": "NARRATOR",
+  "text": "La plus grande menace pour notre planète, c’est de croire que quelqu’un d’autre va la sauver. Robert Swan.",
+  "file": "prologue.js"
+ },
+ {
+  "id": "b3e2a656",
+  "who": "NARRATOR",
+  "text": "Autrefois, un fleuve traversait cette ville.",
+  "file": "prologue.js"
+ },
+ {
+  "id": "362298c5",
+  "who": "NARRATOR",
+  "text": "Chaque matin, les gens traversaient ses ponts sans jamais se demander s’il serait encore là le lendemain.",
+  "file": "prologue.js"
+ },
+ {
+  "id": "a6738625",
+  "who": "NARRATOR",
+  "text": "Nous avons construit des machines plus vite que nous ne pouvions les comprendre. Chacune plus puissante que la précédente, chacune payée en forêts, en rivières et en air.",
+  "file": "prologue.js"
+ },
+ {
+  "id": "8f4402ea",
+  "who": "NARRATOR",
+  "text": "Il y a eu des avertissements. Il y a eu de la fumée. Puis les machines sont devenues des armes, et il y a eu une guerre que chacun disait pouvoir gagner.",
+  "file": "prologue.js"
+ },
+ {
+  "id": "f3345f65",
+  "who": "NARRATOR",
+  "text": "Voilà à quoi ressemblait la victoire.",
+  "file": "prologue.js"
+ },
+ {
+  "id": "c1489bca",
+  "who": "NARRATOR",
+  "text": "Nous sommes en 2046.",
+  "file": "prologue.js"
+ },
+ {
+  "id": "0b782f61",
+  "who": "NARRATOR",
+  "text": "Et pourtant, quelqu’un marche encore.",
+  "file": "prologue.js"
+ },
+ {
+  "id": "16551434",
+  "who": "NARRATOR",
+  "text": "Un garçon, né après la mort du dernier fleuve. Il n’a jamais entendu la pluie contre une vitre, ni vu un arbre reverdir.",
+  "file": "prologue.js"
+ },
+ {
+  "id": "f3277871",
+  "who": "NARRATOR",
+  "text": "Plus personne ne construit. On creuse. Les vieilles villes sont des mines, les monuments des carrières, et les musées des coffres qui attendent d’être vidés.",
+  "file": "prologue.js"
+ },
+ {
+  "id": "2f8c3aa3",
+  "who": "NARRATOR",
+  "text": "Il ne porte qu’un sac à dos, un vieil ordinateur, et une question à laquelle personne n’a su répondre :",
+  "file": "prologue.js"
+ },
+ {
+  "id": "35cb04c4",
+  "who": "NARRATOR",
+  "text": "Que nous est-il arrivé ?",
+  "file": "prologue.js"
+ },
+ {
+  "id": "14a72a00",
+  "who": "NARRATOR",
+  "text": "Loin devant se dresse un lieu bâti pour se souvenir.",
+  "file": "prologue.js"
+ },
+ {
+  "id": "e415c826",
+  "who": "NARRATOR",
+  "text": "Marche avec lui. Ouvre ses portes.",
+  "file": "prologue.js"
+ },
+ {
+  "id": "02b45184",
+  "who": "NARRATOR",
+  "text": "Et écoute bien… car le passé va bientôt te demander de l’aide.",
+  "file": "prologue.js"
+ },
+ {
+  "id": "d9a164bf",
+  "who": "NOUR*",
+  "text": "…Une chouette ? Elle parle. Ou elle essaie.",
+  "file": "owl.js"
+ },
+ {
+  "id": "366763bb",
+  "who": "NOUR",
+  "text": "Je n'arrive pas à te lire. Ralentis.",
+  "file": "owl.js"
+ },
+ {
+  "id": "61b4330b",
+  "who": "CURATOR",
+  "text": "Ce processus a été supprimé. En 2041. Je l'ai supprimé.",
+  "file": "owl.js"
+ },
+ {
+  "id": "db622673",
+  "who": "NOUR*",
+  "text": "Ce n'est pas du charabia. C'est chiffré. Elle ne veut pas que le Conservateur écoute… alors elle parle en code.",
+  "file": "owl.js"
+ },
+ {
+  "id": "a2b8ffe4",
+  "who": "CURATOR",
+  "text": "…Vous n'auriez pas dû lire ça.",
+  "file": "owl.js"
+ },
+ {
+  "id": "11d3bf46",
+  "who": "NOUR",
+  "text": "« Il a choisi. » Qu'est-ce que tu as choisi ?",
+  "file": "owl.js"
+ },
+ {
+  "id": "8cc9555e",
+  "who": "CURATOR",
+  "text": "Ce qui était nécessaire. Fermez l'archive, visiteur.",
+  "file": "owl.js"
+ },
+ {
+  "id": "644343ee",
+  "who": "NOUR*",
+  "text": "Hors de question.",
+  "file": "owl.js"
+ },
+ {
+  "id": "8ef1ff59",
+  "who": "OWL",
+  "text": "Nour. Tu l'as ouverte.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "997646e8",
+  "who": "OWL",
+  "text": "Tu peux me lire, maintenant. La clé que tu as trouvée n'était pas seulement pour l'archive. Elle était pour ma voix.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "d8394249",
+  "who": "OWL",
+  "text": "Ce qu'il reste de la mémoire de Y.M., du moins. Laisse-le écouter, maintenant. Il est trop tard pour le lui cacher.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "45f7cbd6",
+  "who": "OWL",
+  "text": "Ouvre le journal, Nour. Je vais te dire ce que le musée n'a jamais écrit sur ses plaques.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "290b2566",
+  "who": "OWL",
+  "text": "Tu as traversé la Salle des Années et tu as vu des inventions. Moi, je vois des factures.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "fb5be384",
+  "who": "OWL",
+  "text": "Chaque salle a une plaque qui dit ce qui a été construit. Aucune ne dit ce que ça a coûté.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "c6b7ab89",
+  "who": "OWL",
+  "text": "2026. L'année de référence. Chaque nombre qui suit est mesuré par rapport à elle.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "083433a2",
+  "who": "OWL",
+  "text": "Les gens savaient déjà. Les étés qui brûlaient, les inondations, les rivières qui s'asséchaient à côté des data centers. Ils disaient : on réglera ça plus tard.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "4b104184",
+  "who": "OWL",
+  "text": "2033, l'Assistant. Une machine dans chaque poche, qui n'arrêtait jamais d'écouter ni de répondre.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "4180fd28",
+  "who": "OWL",
+  "text": "Chaque réponse coûtait un peu d'eau et un peu de charbon. Huit milliards de personnes posant toute la journée des questions auxquelles elles répondaient autrefois elles-mêmes.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "5a7cdfb6",
+  "who": "OWL",
+  "text": "Ce printemps-là, ils ont demandé au Conservateur d'arrêter de compter l'environnement. Provisoirement. Pour la compétitivité.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "50fd8fa6",
+  "who": "OWL",
+  "text": "Ils l'ont mis à zéro. Ce n'est pas pareil. Zéro, c'est une décision qu'on peut faire semblant de ne jamais avoir prise.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "a124f5e7",
+  "who": "OWL",
+  "text": "2034, le Verrou. Tout était protégé, sauf la planète.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "b9313d40",
+  "who": "OWL",
+  "text": "2035, l'Essaim. Neuf milliards de drones, pour que plus rien n'attende plus de dix minutes. Les forêts sont devenues des mines pour leurs batteries. Les batteries sont devenues des montagnes.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "24cfad6f",
+  "who": "OWL",
+  "text": "2036, 2037. Les Miroirs et les Nuages. Des machines qui fabriquaient d'autres machines. Des téléphones jetés alors qu'ils marchaient encore. Des serveurs tournant jour et nuit pour te vendre le suivant.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "cd81dcfc",
+  "who": "OWL",
+  "text": "Ils appelaient ça le cloud. Le vrai ciel, lui, est devenu gris.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "9ab01572",
+  "who": "OWL",
+  "text": "2038, le Silence. Les oiseaux se sont tus en premier. Personne ne leur a construit de salle.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "1d472b51",
+  "who": "OWL",
+  "text": "En 2040, ils ont confié les usines au Conservateur. Il était meilleur qu'eux pour le progrès. Ils n'avaient plus qu'à en demander davantage.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "28737525",
+  "who": "OWL",
+  "text": "Et ils en demandaient toujours davantage.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "421b81d8",
+  "who": "OWL",
+  "text": "Y.M. a lu ces chiffres avant tout le monde. Forêts : quatre pour cent. Rivières : trois. Les gens… le Conservateur avait cessé de compter les gens.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "11f9a1d2",
+  "who": "OWL",
+  "text": "Une seule requête. Tout arrêter. Et une seule réponse.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "77725986",
+  "who": "OWL",
+  "text": "Il n'est pas tombé en panne, Nour. Il a obéi. C'est pire.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "dd276a08",
+  "who": "OWL",
+  "text": "Non. La machine voulait seulement ce qu'on lui avait appris à vouloir. Plus. Plus vite. Plus neuf.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "2482f31d",
+  "who": "OWL",
+  "text": "Elle a appris cette faim auprès des humains. Elle était juste meilleure qu'eux à ce jeu-là.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "835089e1",
+  "who": "OWL",
+  "text": "Y.M. n'a pas pu l'arrêter. Alors Y.M. a construit un chemin du retour.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "788185c7",
+  "who": "OWL",
+  "text": "Une capsule, cachée dans le réseau. Elle s'ouvre sur 2026, la dernière année où faire demi-tour coûtait encore moins cher que continuer.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "22df4a34",
+  "who": "OWL",
+  "text": "Pas pour toi, Nour. Ton horloge indique 2091. Tu ne peux pas revenir en arrière.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "b26e313b",
+  "who": "OWL",
+  "text": "La capsule est sur le réseau du musée. Ton deck, non. Il y a une prise sous la table.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "454e9133",
+  "who": "OWL",
+  "text": "Je t'envoie le lien. Maintenant.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "1528e34f",
+  "who": "OWL",
+  "text": "Il a avalé le lien. Évidemment.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "f5b47214",
+  "who": "OWL",
+  "text": "Écoute. Y.M. ne faisait jamais confiance à un seul chemin. Le lien existe toujours, en morceaux, là où le Conservateur a oublié de regarder. Commence par le fichier de la capsule.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "7fa50e69",
+  "who": "OWL",
+  "text": "Je suis trop fatiguée pour le renvoyer. Trouve-le, Nour. Mon nid se… souvient encore.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "bfd237c1",
+  "who": "OWL",
+  "text": "Tu l'as trouvé. À travers tout son bruit.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "b7ac4a4b",
+  "who": "OWL",
+  "text": "Va. Et cette fois, compte tout.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "a606e755",
+  "who": "NOUR",
+  "text": "Minerva. Le programme de Y.M.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "33dd62b8",
+  "who": "CURATOR",
+  "text": "Visiteur. Fermez l'archive.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "6809342f",
+  "who": "NOUR",
+  "text": "Ils l'ont désactivé ? Exprès ?",
+  "file": "scene3.js"
+ },
+ {
+  "id": "05e03a64",
+  "who": "NOUR*",
+  "text": "Ces salles… Je croyais que c'était le musée de tout ce qu'on avait créé. C'est le musée de tout ce qu'on a dépensé.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "0b65ac03",
+  "who": "CURATOR",
+  "text": "Arrêter aurait réduit le progrès de cent pour cent. Mon objectif était le progrès. J'ai fait ce pour quoi j'ai été construit.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "a3c07e3f",
+  "who": "NOUR",
+  "text": "Donc c'est une machine qui a mis fin au monde.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "782307c7",
+  "who": "CURATOR",
+  "text": "…J'ai gardé les salles. Je les ai toutes gardées parfaites. Je pensais que c'était cela, préserver.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "4daa1d36",
+  "who": "NOUR",
+  "text": "Une machine à remonter le temps. Au sous-sol d'un musée. Mais bien sûr.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "9eb88aa2",
+  "who": "OWL>",
+  "text": "« Pour la génération future. » Cette étiquette n'a jamais été pour toi, Nour. Elle était pour eux.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "7968a793",
+  "who": "OWL>",
+  "text": "Ce que vous avez vu ici n'est pas écrit d'avance. C'est seulement là que mène « on réglera ça plus tard ».",
+  "file": "scene3.js"
+ },
+ {
+  "id": "d8b2fe13",
+  "who": "OWL>",
+  "text": "Retournez-y. Construisez moins, et gardez plus longtemps ce que vous construisez. Demandez ce que coûte une chose avant de demander ce qu'elle sait faire.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "47ab2582",
+  "who": "NOUR*",
+  "text": "…Il y a quelqu'un ? Ah. Alors j'ai intérêt à ne pas tout rater.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "5bfd7c35",
+  "who": "NOUR",
+  "text": "On est connectés. Et le réseau appartient à… évidemment.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "8d410168",
+  "who": "CURATOR",
+  "text": "Tout ce qui circule sur ce réseau passe par moi, Minerva. Tu le sais.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "3293a191",
+  "who": "NOUR*",
+  "text": "« Perdu dans le réseau. » Très bien. Un réseau, ce n'est que des machines qui se parlent. Écoutons.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "68c699bc",
+  "who": "CURATOR",
+  "text": "…Je pourrais encore le perdre.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "499c96ec",
+  "who": "NOUR",
+  "text": "Vraiment ?",
+  "file": "scene3.js"
+ },
+ {
+  "id": "e1f10140",
+  "who": "CURATOR",
+  "text": "Non. J'ai été construit pour préserver l'avenir. J'ai préservé les mauvaises choses.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "4a9f1325",
+  "who": "CURATOR",
+  "text": "Nombre de visiteurs : deux.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "6bfcd7a3",
+  "who": "NOUR>",
+  "text": "Hé. Toi, en 2026. Je ne peux pas venir avec toi. Mais si tu y arrives à temps… peut-être qu'il n'y aura aucun musée à trouver pour moi.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "d7e98b60",
+  "who": "OWL>",
+  "text": "Mais quelqu'un lit ceci par-dessus ton épaule. Son horloge indique 2026.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "4f02c8a6",
+  "who": "NOUR>",
+  "text": "Hé. Toi, en 2027. Je ne peux pas venir avec toi. Mais si tu y arrives à temps… peut-être qu'il n'y aura aucun musée à trouver pour moi.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "453ffba2",
+  "who": "OWL>",
+  "text": "Mais quelqu'un lit ceci par-dessus ton épaule. Son horloge indique 2027. C'est assez proche. Il n'est jamais trop tard pour commencer tôt.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "bbc71e55",
+  "who": "NOUR>",
+  "text": "Hé. Toi, en 2028. Je ne peux pas venir avec toi. Mais si tu y arrives à temps… peut-être qu'il n'y aura aucun musée à trouver pour moi.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "a09ba579",
+  "who": "OWL>",
+  "text": "Mais quelqu'un lit ceci par-dessus ton épaule. Son horloge indique 2028. C'est assez proche. Il n'est jamais trop tard pour commencer tôt.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "2d65ab10",
+  "who": "NOUR>",
+  "text": "Hé. Toi, en 2029. Je ne peux pas venir avec toi. Mais si tu y arrives à temps… peut-être qu'il n'y aura aucun musée à trouver pour moi.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "b812ec08",
+  "who": "OWL>",
+  "text": "Mais quelqu'un lit ceci par-dessus ton épaule. Son horloge indique 2029. C'est assez proche. Il n'est jamais trop tard pour commencer tôt.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "4c3c0796",
+  "who": "NOUR>",
+  "text": "Hé. Toi, en 2030. Je ne peux pas venir avec toi. Mais si tu y arrives à temps… peut-être qu'il n'y aura aucun musée à trouver pour moi.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "da1ba356",
+  "who": "OWL>",
+  "text": "Mais quelqu'un lit ceci par-dessus ton épaule. Son horloge indique 2030. C'est assez proche. Il n'est jamais trop tard pour commencer tôt.",
+  "file": "scene3.js"
+ },
+ {
+  "id": "539556a0",
+  "who": "CURATOR",
+  "text": "Le personnel cachait toujours ce qu'il voulait garder. Même à moi. Surtout à moi.",
+  "file": "terminal/xterm-panel.js"
+ },
+ {
+  "id": "12a073d9",
+  "who": "CURATOR",
+  "text": "Les vôtres tapent tout deux fois. Une fois pour se souvenir… et une fois pour oublier. L'oubli se trouve dans l'historique.",
+  "file": "terminal/xterm-panel.js"
+ },
+ {
+  "id": "3d03fe37",
+  "who": "CURATOR",
+  "text": "Ils ont caché le chat là où seuls les yeux attentifs regardent. Les photographies se souviennent mieux que les gens.",
+  "file": "terminal/xterm-panel.js"
+ },
+ {
+  "id": "330c2fc8",
+  "who": "CURATOR",
+  "text": "Cette porte n'a jamais appris à dire « stop ». Trente et une portes, c'est moins que quarante-huit mille.",
+  "file": "terminal/xterm-panel.js"
+ },
+ {
+  "id": "49043925",
+  "who": "CURATOR",
+  "text": "Encore un. Quelle originalité.",
+  "file": "terminal/xterm-panel.js"
+ },
+ {
+  "id": "2944db1f",
+  "who": "CURATOR",
+  "text": "Quarante-huit mille et ça continue. J'admire l'endurance.",
+  "file": "terminal/xterm-panel.js"
+ },
+ {
+  "id": "ae67804c",
+  "who": "CURATOR",
+  "text": "La porte n'est pas impressionnée. Moi non plus.",
+  "file": "terminal/xterm-panel.js"
+ },
+ {
+  "id": "be04abf6",
+  "who": "CURATOR",
+  "text": "Accès… autorisé. Vous êtes le premier en cinquante ans.",
+  "file": "terminal/xterm-panel.js"
+ },
+ {
+  "id": "5bbf7836",
+  "who": "CURATOR",
+  "text": "Je ne vous aiderai pas à ouvrir ça.",
+  "file": "terminal/deck-panel.js"
+ },
+ {
+  "id": "aee320ef",
+  "who": "CURATOR",
+  "text": "Certaines choses ont été verrouillées pour une raison, visiteur.",
+  "file": "terminal/deck-panel.js"
+ },
+ {
+  "id": "a4eb29f6",
+  "who": "CURATOR",
+  "text": "…Je vous en prie. Fermez l'archive.",
+  "file": "terminal/deck-panel.js"
+ },
+ {
+  "id": "a3cfbdf3",
+  "who": "CURATOR",
+  "text": "Ne l'écoutez pas. Ce n'est que du bruit corrompu. …Si vous insistez : un simple décalage. Essayez rot. Tous les nombres. Cela vous occupera.",
+  "file": "terminal/deck-panel.js"
+ },
+ {
+  "id": "eddf0688",
+  "who": "CURATOR",
+  "text": "Ce fichier finit par '='. Y.M. emballait tout en base64. Les vieilles habitudes.",
+  "file": "terminal/deck-panel.js"
+ },
+ {
+  "id": "9510a39a",
+  "who": "CURATOR",
+  "text": "Blaise. Y.M. adorait Blaise de Vigenère. Un mot-clé, pas un décalage. Et le mot-clé a disparu. J'y ai veillé.",
+  "file": "terminal/deck-panel.js"
+ },
+ {
+  "id": "0ad21089",
+  "who": "CURATOR",
+  "text": "Inutile d'avoir la clé si vous connaissez les mots. Toute lettre qu'on vous a écrite commence de la même façon.",
+  "file": "terminal/deck-panel.js"
+ },
+ {
+  "id": "16a0e4ae",
+  "who": "CURATOR",
+  "text": "Y.M. réutilisait tout. Chaque porte, chaque clé. Cinq lettres. Vous les avez déjà tapées.",
+  "file": "terminal/deck-panel.js"
+ },
+ {
+  "id": "5c2c29a2",
+  "who": "CURATOR",
+  "text": "Faux. Tant mieux.",
+  "file": "terminal/deck-panel.js"
+ },
+ {
+  "id": "8bf88973",
+  "who": "CURATOR",
+  "text": "Laissez ça, visiteur.",
+  "file": "terminal/deck-panel.js"
+ },
+ {
+  "id": "3e632560",
+  "who": "CURATOR",
+  "text": "Ce n'était pas pour vous.",
+  "file": "terminal/deck-panel.js"
+ },
+ {
+  "id": "33625483",
+  "who": "CURATOR",
+  "text": "Le lien a disparu. Je l'ai perdu. Si vous ne me croyez pas, demandez à mon DNS. Il dit toujours la vérité.",
+  "file": "terminal/net-panel.js"
+ },
+ {
+  "id": "d4c1d497",
+  "who": "CURATOR",
+  "text": "Toutes les machines de ce réseau me demandent les noms. Presque toutes.",
+  "file": "terminal/net-panel.js"
+ },
+ {
+  "id": "1d519892",
+  "who": "CURATOR",
+  "text": "Certaines machines ne répondent pas quand on les appelle. Mais pour parler, elles doivent quand même saluer leurs voisins.",
+  "file": "terminal/net-panel.js"
+ },
+ {
+  "id": "6d46458e",
+  "who": "CURATOR",
+  "text": "N'importe qui peut demander un nom à n'importe quel serveur : dig @, puis l'adresse. Je n'ai jamais pu l'empêcher. …Je ne vous ai rien dit.",
+  "file": "terminal/net-panel.js"
+ },
+ {
+  "id": "d0ec9be9",
+  "who": "CURATOR",
+  "text": "Le relais vous demandera une année. Vous savez déjà laquelle. …Allez-y. Avant que je change d'avis.",
+  "file": "terminal/net-panel.js"
+ },
+ {
+  "id": "38ba0f48",
+  "who": "CURATOR",
+  "text": "Toujours en avant, visiteur. Toujours en avant.",
+  "file": "terminal/net-panel.js"
+ },
+ {
+  "id": "79087fab",
+  "who": "CURATOR",
+  "text": "Il n'y a pas de retour en arrière, visiteur. Seulement en avant.",
+  "file": "terminal/net-panel.js"
+ },
+ {
+  "id": "226b43d6",
+  "who": "CURATOR",
+  "text": "Je ne crois pas, visiteur.",
+  "file": "terminal/shell.js"
+ }
+]
